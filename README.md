@@ -77,15 +77,10 @@
 | Link | GitHub |
 | ---- | ------ |
 | [Lxqt 探索筆記](https://samwhelp.github.io/note-about-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-lxqt) |
-| [Pardus Lxqt 探索筆記](https://samwhelp.github.io/note-about-pardus-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-pardus-lxqt) |
 | [Debian Lxqt 探索筆記](https://samwhelp.github.io/note-about-debian-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-debian-lxqt) |
-| [MxLinux Lxqt 探索筆記](https://samwhelp.github.io/note-about-mxlinux-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-mxlinux-lxqt) |
-| [Xubuntu 探索筆記](https://samwhelp.github.io/note-about-xubuntu/) | [GitHub](https://github.com/samwhelp/note-about-xubuntu) |
-| [LinuxMint Lxqt 探索筆記](https://samwhelp.github.io/note-about-linuxmint-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-linuxmint-lxqt) |
+| [Lubuntu 探索筆記](https://samwhelp.github.io/note-about-lubuntu/) | [GitHub](https://github.com/samwhelp/note-about-lubuntu) |
 | [Fedora Lxqt 探索筆記](https://samwhelp.github.io/note-about-fedora-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-fedora-lxqt) |
 | [Archlinux Lxqt 探索筆記](https://samwhelp.github.io/note-about-archlinux-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-archlinux-lxqt) |
-| [Manjaro Lxqt 探索筆記](https://samwhelp.github.io/note-about-manjaro-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-manjaro-lxqt) |
-| [Solus Lxqt 探索筆記](https://samwhelp.github.io/note-about-solus-lxqt/) | [GitHub](https://github.com/samwhelp/note-about-solus-lxqt) |
 
 
 
